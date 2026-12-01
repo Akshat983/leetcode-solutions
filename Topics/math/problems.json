@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-10-14T20:04:48.016Z",
+  "updatedAt": "2026-12-01T12:20:04.948Z",
   "problems": [
     {
       "frontendId": "89",
@@ -64,6 +64,26 @@
           "path": "0836-rectangle-overlap/0836-rectangle-overlap.java",
           "sha": "79c973b7956bf44acbdbc0035e995afe3be86dc9",
           "lastSyncedAt": "2026-09-14T09:46:52.452Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1201",
+      "title": "Ugly Number III",
+      "slug": "ugly-number-iii",
+      "problemName": "1201-ugly-number-iii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/ugly-number-iii/",
+      "folderPath": "1201-ugly-number-iii/",
+      "readmePath": "1201-ugly-number-iii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1201-ugly-number-iii.java",
+          "path": "1201-ugly-number-iii/1201-ugly-number-iii.java",
+          "sha": "5a1c5c2758795106bb34fa896309eeb4b2a3508c",
+          "lastSyncedAt": "2026-12-01T12:20:04.948Z"
         }
       ]
     },

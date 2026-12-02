@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-10-09T18:30:49.397Z",
+  "updatedAt": "2026-12-02T20:32:13.230Z",
   "problems": [
     {
       "frontendId": "20",
@@ -204,6 +204,26 @@
           "path": "1190-reverse-substrings-between-each-pair-of-parentheses/1190-reverse-substrings-between-each-pair-of-parentheses.java",
           "sha": "ae3ec257cc6a8ae6df40e4299f5c35ea5ced4a21",
           "lastSyncedAt": "2026-09-27T14:00:39.974Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1202",
+      "title": "Smallest String With Swaps",
+      "slug": "smallest-string-with-swaps",
+      "problemName": "1202-smallest-string-with-swaps",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-string-with-swaps/",
+      "folderPath": "1202-smallest-string-with-swaps/",
+      "readmePath": "1202-smallest-string-with-swaps/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1202-smallest-string-with-swaps.java",
+          "path": "1202-smallest-string-with-swaps/1202-smallest-string-with-swaps.java",
+          "sha": "bd55f8de90c8724a345b692cc05c49740a41d9ce",
+          "lastSyncedAt": "2026-12-02T20:32:13.230Z"
         }
       ]
     },

@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-10-16T20:26:55.131Z",
+  "updatedAt": "2026-12-02T20:32:13.230Z",
   "problems": [
     {
       "frontendId": "101",
@@ -164,6 +164,26 @@
           "path": "0993-cousins-in-binary-tree/0993-cousins-in-binary-tree.java",
           "sha": "5446a08c4126beb419e750b8f81ea74106c065ed",
           "lastSyncedAt": "2026-10-15T21:27:17.899Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1202",
+      "title": "Smallest String With Swaps",
+      "slug": "smallest-string-with-swaps",
+      "problemName": "1202-smallest-string-with-swaps",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-string-with-swaps/",
+      "folderPath": "1202-smallest-string-with-swaps/",
+      "readmePath": "1202-smallest-string-with-swaps/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1202-smallest-string-with-swaps.java",
+          "path": "1202-smallest-string-with-swaps/1202-smallest-string-with-swaps.java",
+          "sha": "bd55f8de90c8724a345b692cc05c49740a41d9ce",
+          "lastSyncedAt": "2026-12-02T20:32:13.230Z"
         }
       ]
     }

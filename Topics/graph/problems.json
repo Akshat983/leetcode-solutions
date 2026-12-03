@@ -5,7 +5,7 @@
     "name": "Graph Theory",
     "tagId": "24"
   },
-  "updatedAt": "2026-12-03T19:24:17.321Z",
+  "updatedAt": "2026-12-03T19:24:28.566Z",
   "problems": [
     {
       "frontendId": "1203",
@@ -23,7 +23,7 @@
           "filename": "1203-sort-items-by-groups-respecting-dependencies.java",
           "path": "1203-sort-items-by-groups-respecting-dependencies/1203-sort-items-by-groups-respecting-dependencies.java",
           "sha": "0db6cb66624d803721d4d723b2f937277695d6e6",
-          "lastSyncedAt": "2026-12-03T19:24:17.321Z"
+          "lastSyncedAt": "2026-12-03T19:24:28.566Z"
         }
       ]
     }

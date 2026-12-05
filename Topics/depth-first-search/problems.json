@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-03T19:24:28.566Z",
+  "updatedAt": "2026-12-05T22:48:41.700Z",
   "problems": [
     {
       "frontendId": "101",
@@ -44,6 +44,26 @@
           "path": "0104-maximum-depth-of-binary-tree/0104-maximum-depth-of-binary-tree.java",
           "sha": "25276a35c1c1fd47af29e9cdb75b5280c7054cc0",
           "lastSyncedAt": "2026-10-16T20:26:55.131Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "114",
+      "title": "Flatten Binary Tree to Linked List",
+      "slug": "flatten-binary-tree-to-linked-list",
+      "problemName": "0114-flatten-binary-tree-to-linked-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/flatten-binary-tree-to-linked-list/",
+      "folderPath": "0114-flatten-binary-tree-to-linked-list/",
+      "readmePath": "0114-flatten-binary-tree-to-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0114-flatten-binary-tree-to-linked-list.java",
+          "path": "0114-flatten-binary-tree-to-linked-list/0114-flatten-binary-tree-to-linked-list.java",
+          "sha": "ff7a61872c98c26a7c65d819a1c1a21f6ab28e4e",
+          "lastSyncedAt": "2026-12-05T22:48:41.700Z"
         }
       ]
     },

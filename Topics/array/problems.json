@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-02T20:32:13.230Z",
+  "updatedAt": "2026-12-06T00:28:02.506Z",
   "problems": [
     {
       "frontendId": "18",
@@ -284,6 +284,26 @@
           "path": "2091-removing-minimum-and-maximum-from-array/2091-removing-minimum-and-maximum-from-array.java",
           "sha": "e31ab3adb456789523f3b2fafa07b644bddb681e",
           "lastSyncedAt": "2026-09-01T16:33:45.383Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2097",
+      "title": "Valid Arrangement of Pairs",
+      "slug": "valid-arrangement-of-pairs",
+      "problemName": "2097-valid-arrangement-of-pairs",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-arrangement-of-pairs/",
+      "folderPath": "2097-valid-arrangement-of-pairs/",
+      "readmePath": "2097-valid-arrangement-of-pairs/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2097-valid-arrangement-of-pairs.java",
+          "path": "2097-valid-arrangement-of-pairs/2097-valid-arrangement-of-pairs.java",
+          "sha": "eb99c29aae7c7e909c9c5c18d183471f447421b9",
+          "lastSyncedAt": "2026-12-06T00:28:02.506Z"
         }
       ]
     },

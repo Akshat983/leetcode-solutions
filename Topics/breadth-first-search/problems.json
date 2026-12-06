@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-06T22:43:39.329Z",
+  "updatedAt": "2026-12-06T22:54:55.475Z",
   "problems": [
     {
       "frontendId": "101",
@@ -84,6 +84,26 @@
           "path": "0104-maximum-depth-of-binary-tree/0104-maximum-depth-of-binary-tree.java",
           "sha": "25276a35c1c1fd47af29e9cdb75b5280c7054cc0",
           "lastSyncedAt": "2026-10-16T20:26:55.131Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "112",
+      "title": "Path Sum",
+      "slug": "path-sum",
+      "problemName": "0112-path-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/path-sum/",
+      "folderPath": "0112-path-sum/",
+      "readmePath": "0112-path-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0112-path-sum.java",
+          "path": "0112-path-sum/0112-path-sum.java",
+          "sha": "6df96cfaf195e96ca6e12bb2c30434a8f53a5a82",
+          "lastSyncedAt": "2026-12-06T22:54:55.475Z"
         }
       ]
     },

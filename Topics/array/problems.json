@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-06T00:28:02.506Z",
+  "updatedAt": "2026-12-06T22:21:55.787Z",
   "problems": [
     {
       "frontendId": "18",
@@ -124,6 +124,26 @@
           "path": "0054-spiral-matrix/0054-spiral-matrix.java",
           "sha": "1b72acafdcb34fce70d7250b87c4d4a055772ea4",
           "lastSyncedAt": "2026-10-02T16:36:01.607Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "105",
+      "title": "Construct Binary Tree from Preorder and Inorder Traversal",
+      "slug": "construct-binary-tree-from-preorder-and-inorder-traversal",
+      "problemName": "0105-construct-binary-tree-from-preorder-and-inorder-traversal",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/",
+      "folderPath": "0105-construct-binary-tree-from-preorder-and-inorder-traversal/",
+      "readmePath": "0105-construct-binary-tree-from-preorder-and-inorder-traversal/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0105-construct-binary-tree-from-preorder-and-inorder-traversal.java",
+          "path": "0105-construct-binary-tree-from-preorder-and-inorder-traversal/0105-construct-binary-tree-from-preorder-and-inorder-traversal.java",
+          "sha": "20764f05e8a01d989fceb540b32a1b91f38e238f",
+          "lastSyncedAt": "2026-12-06T22:21:55.787Z"
         }
       ]
     },

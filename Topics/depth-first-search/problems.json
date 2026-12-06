@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-06T22:54:55.475Z",
+  "updatedAt": "2026-12-06T23:04:34.193Z",
   "problems": [
     {
       "frontendId": "98",
@@ -124,6 +124,26 @@
           "path": "0116-populating-next-right-pointers-in-each-node/0116-populating-next-right-pointers-in-each-node.java",
           "sha": "7e9d3ff8774c0162cc4404fca6f3cab3b44b14a9",
           "lastSyncedAt": "2026-10-15T20:53:07.456Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "129",
+      "title": "Sum Root to Leaf Numbers",
+      "slug": "sum-root-to-leaf-numbers",
+      "problemName": "0129-sum-root-to-leaf-numbers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-root-to-leaf-numbers/",
+      "folderPath": "0129-sum-root-to-leaf-numbers/",
+      "readmePath": "0129-sum-root-to-leaf-numbers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0129-sum-root-to-leaf-numbers.java",
+          "path": "0129-sum-root-to-leaf-numbers/0129-sum-root-to-leaf-numbers.java",
+          "sha": "474614a06ce10bd4e8926cc4247b7b43dc46309b",
+          "lastSyncedAt": "2026-12-06T23:04:34.193Z"
         }
       ]
     },

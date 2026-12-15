@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-10-28T20:36:27.258Z",
+  "updatedAt": "2026-12-15T00:13:10.696Z",
   "problems": [
     {
       "frontendId": "22",
@@ -104,6 +104,26 @@
           "path": "0089-gray-code/0089-gray-code.java",
           "sha": "cf0db2bd9d1285ce1c16f737a8ddb5f3409a4b88",
           "lastSyncedAt": "2026-09-27T14:10:52.207Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "95",
+      "title": "Unique Binary Search Trees II",
+      "slug": "unique-binary-search-trees-ii",
+      "problemName": "0095-unique-binary-search-trees-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-binary-search-trees-ii/",
+      "folderPath": "0095-unique-binary-search-trees-ii/",
+      "readmePath": "0095-unique-binary-search-trees-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0095-unique-binary-search-trees-ii.java",
+          "path": "0095-unique-binary-search-trees-ii/0095-unique-binary-search-trees-ii.java",
+          "sha": "9a3f5afb0f42ac6abb60f8cd88ea9afa6d31eb5c",
+          "lastSyncedAt": "2026-12-15T00:13:10.696Z"
         }
       ]
     },
